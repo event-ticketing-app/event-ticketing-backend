@@ -35,7 +35,9 @@ namespace Access.API.Controllers
                 OrganizerName = e.Organizer?.Name ?? string.Empty,
                 OrganizerEmail = e.Organizer?.Email ?? string.Empty,
                 Status = e.Status,
-                Location = e.Location
+                Location = e.Location,
+                Latitude = e.Latitude,
+                Longitude = e.Longitude
             }));
         }
 
@@ -57,7 +59,9 @@ namespace Access.API.Controllers
                 OrganizerName = e.Organizer?.Name ?? string.Empty,
                 OrganizerEmail = e.Organizer?.Email ?? string.Empty,
                 Status = e.Status,
-                Location = e.Location
+                Location = e.Location,
+                Latitude = e.Latitude,
+                Longitude = e.Longitude
             });
         }
 
@@ -72,6 +76,8 @@ namespace Access.API.Controllers
                 Price = dto.Price,
                 TicketCapacity = dto.TicketCapacity,
                 Location = dto.Location,
+                Latitude = dto.Latitude,
+                Longitude = dto.Longitude,
                 ImageUrl = dto.ImageUrl,
                 OrganizerId = dto.OrganizerId,
                 // Events created by an admin are published directly
@@ -90,7 +96,9 @@ namespace Access.API.Controllers
                 TicketCapacity = newEvent.TicketCapacity,
                 ImageUrl = newEvent.ImageUrl,
                 Status = newEvent.Status,
-                Location = newEvent.Location
+                Location = newEvent.Location,
+                Latitude = newEvent.Latitude,
+                Longitude = newEvent.Longitude
             });
         }
 
@@ -106,6 +114,8 @@ namespace Access.API.Controllers
             eventItem.Price = dto.Price;
             eventItem.TicketCapacity = dto.TicketCapacity;
             eventItem.Location = dto.Location;
+            eventItem.Latitude = dto.Latitude;
+            eventItem.Longitude = dto.Longitude;
             eventItem.ImageUrl = dto.ImageUrl;
 
             await _eventRepository.UpdateAsync(id, eventItem);

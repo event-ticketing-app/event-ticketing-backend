@@ -41,6 +41,8 @@ namespace Access.API.Controllers
                 Status = e.Status,
                 OrganizerId = e.OrganizerId,
                 Location = e.Location,
+                Latitude = e.Latitude,
+                Longitude = e.Longitude,
                 TicketsSold = soldCounts.GetValueOrDefault(e.Id)
 
             }));
@@ -63,6 +65,8 @@ namespace Access.API.Controllers
                 ImageUrl = dto.ImageUrl,
                 TicketCapacity = dto.TicketCapacity,
                 Location = dto.Location,
+                Latitude = dto.Latitude,
+                Longitude = dto.Longitude,
                 // Organizer events always need admin approval
                 Status = EventStatus.Pending
             };
@@ -82,6 +86,8 @@ namespace Access.API.Controllers
                 Status = newEvent.Status,
                 OrganizerId = newEvent.OrganizerId,
                 Location = newEvent.Location,
+                Latitude = newEvent.Latitude,
+                Longitude = newEvent.Longitude,
                 TicketsSold = 0
 
             };
@@ -111,6 +117,8 @@ namespace Access.API.Controllers
                 Status = eventItem.Status,
                 OrganizerId = eventItem.OrganizerId,
                 Location = eventItem.Location,
+                Latitude = eventItem.Latitude,
+                Longitude = eventItem.Longitude,
                 TicketsSold = soldCount
 
             };
@@ -145,6 +153,8 @@ namespace Access.API.Controllers
                 ImageUrl = dto.ImageUrl,
                 TicketCapacity = dto.TicketCapacity,
                 Location = dto.Location,
+                Latitude = dto.Latitude,
+                Longitude = dto.Longitude,
                 // Any change made by an organizer must be approved again
                 Status = EventStatus.Pending
             };
@@ -201,6 +211,8 @@ namespace Access.API.Controllers
                 Status = e.Status,
                 OrganizerId = e.OrganizerId,
                 Location = e.Location,
+                Latitude = e.Latitude,
+                Longitude = e.Longitude,
                 TicketsSold = soldCounts.GetValueOrDefault(e.Id)
             }));
         }

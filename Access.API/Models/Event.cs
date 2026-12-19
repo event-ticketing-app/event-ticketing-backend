@@ -15,6 +15,8 @@ namespace Access.API.Models
         public int TicketCapacity { get; set; }
         public string ImageUrl { get; set; } = string.Empty;
         public string Location { get; set; } = string.Empty;
+        public double? Latitude { get; set; }
+        public double? Longitude { get; set; }
         public EventStatus Status { get; set; } = EventStatus.Pending;
         public byte[] RowVersion { get; set; }
     }

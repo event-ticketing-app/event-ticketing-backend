@@ -46,6 +46,8 @@ namespace Access.API.Repositories
             eventItem.Price = newEvent.Price;
             eventItem.ImageUrl = newEvent.ImageUrl;
             eventItem.Location = newEvent.Location;
+            eventItem.Latitude = newEvent.Latitude;
+            eventItem.Longitude = newEvent.Longitude;
             eventItem.TicketCapacity = newEvent.TicketCapacity;
             eventItem.Status = newEvent.Status;
 

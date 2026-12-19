@@ -14,6 +14,8 @@ namespace Access.API.DTOs
         public EventStatus Status { get; set; }
         public int OrganizerId { get; set; }
         public string Location { get; set; } = string.Empty;
+        public double? Latitude { get; set; }
+        public double? Longitude { get; set; }
         /// <summary>Reserved + purchased tickets. Spots left = TicketCapacity - TicketsSold.</summary>
         public int TicketsSold { get; set; }
     }
